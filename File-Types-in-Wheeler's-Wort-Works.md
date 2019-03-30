@@ -57,3 +57,65 @@ A month goes past and he comes back to his Brew; however, on opening it he disco
 
 Here arrives the convenience of `.berfx`. He could simply have saved the file as a `.berfx` and it doesn't change when being opened, it works on anybodies' system even if they lack any database values.
 ***
+
+### File Layout/Format
+These files have no specific encoding (native utf-8) and also follow a very simple layout.
+##### At the top of file there should be all your ingredients laid out in the following fashion:
+`Grists (Grains):`
+```
+grain§[Grist Name]    {'EBC': [EBC], 'Grav': [Gravity], 'lb:oz': ([Pounds], [Ounces]), 'Grams': [Mass in Grams], 'Percent': [Percentage]}
+```
+---
+`Hops:`
+```
+hop§[Hop Name]    {'Type': '[Type]', 'Alpha': [Alpha], 'Time': [Time], 'Util': [Utilization], 'ibu': [IBU/EBUs], 'lb:oz': ([Pounds], [Ounces]), 'Grams': [Mass in Grams], 'Percent': [Percentages]}
+```
+---
+`Yeasts/Water Chemistry Additions:`
+```
+add§[Name]    [Dictionary of data]
+```
+Or
+```
+add§[Yeast Name]    {'Type': '[Generally D or L]', 'Lab': [Yeast Lab], 'Flocculation': '[Flocculation]', 'Attenuation': '[Attenuation]', 'Temperature': '[Temperature (found in form 19-22°)]', 'Description': '[A Single Line Description of the Yeast]', 'Origin': '[Origin]'}
+```
+Or
+```
+add§[Hop Like Water Chemistry Addition]	{'Values': {'Type': 'Hop', 'Time': [Time]}}
+add§[Malt Like Water Chemistry Addition]    {'Values': {'Type': 'Malt'}}
+```
+##### Then you should have the brew data
+```
+miscel§ogfixed	[Is Original Gravity Fixed (1 or 0)]
+miscel§ebufixed	[Are the IBU/EBUs Fixed (1 or 0)]
+miscel§recipename	[Brew Name]
+```
+##### Then you should have the database
+It follows the exact same format as [brew_data.py](https://github.com/jimbob88/wheelers-wort-works/blob/master/brew_data.py) with a slight twist.
+
+`Grists:`
+```
+database§grist§[Grist Name]    {'EBC': [EBC], 'Type': [Type Int or Str], 'Extract': [Extract], 'Description': '[Single Line Description]', 'Moisture': [Moisture Content], 'Fermentability': [Fermentability]}
+```
+
+`Hops:`
+```
+database§hop§[Hop Name]    {'Form': '[Form]', 'Origin': '[Origin]', 'Alpha': [Alpha], 'Use': '[Use]', 'Description': '[Single Line Description]'}
+```
+`Yeasts:`
+```
+database§yeast§[Yeast Name]    {'Type': '[Generally D or L]', 'Lab': [Lab], 'Flocculation': '[Flocculation]', 'Attenuation': '[Attenuation]', 'Temperature': '18-21°', 'Description': '[Single Line Description]', 'Origin': '[Origin]'}
+```
+`Water Chemistry Additions:`
+```
+database§water_chem§[Name]	{'Values': {'Type': 'Hop', 'Time': [Time]}}
+```
+or
+```
+database§water_chem§[Name]	{'Values': {'Type': 'Malt'}}
+```
+
+**Now you have the constants:**
+```
+database§constant§{'Efficiency': [Efficiency i.e. 0.75], 'Hop Time': [Default Hop Insertion Time], 'Conversion': {'lb-g': [Pounds to Grams Conversion Rate], 'oz-g': [Ounces to Grams Conversion Rate], 'usg-l': [US Gallons to Litres Conversion Rate]}, 'Volume': [Recipe Volume], 'Boil Volume Scale': [How much more Boil Volume is i.e. 1.1], 'Liquor To Grist Ratio': [Liquor to Grist Ratio], 'Attenuation Default': [Current attenuation], 'Save On Close': [Whether or not to save on close], 'Default Boil Time': [Boil Time], 'Replace Defaults': [Overwrite Defaults]}
+```
