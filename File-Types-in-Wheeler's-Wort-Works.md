@@ -119,3 +119,39 @@ database§water_chem§[Name]	{'Values': {'Type': 'Malt'}}
 ```
 database§constant§{'Efficiency': [Efficiency i.e. 0.75], 'Hop Time': [Default Hop Insertion Time], 'Conversion': {'lb-g': [Pounds to Grams Conversion Rate], 'oz-g': [Ounces to Grams Conversion Rate], 'usg-l': [US Gallons to Litres Conversion Rate]}, 'Volume': [Recipe Volume], 'Boil Volume Scale': [How much more Boil Volume is i.e. 1.1], 'Liquor To Grist Ratio': [Liquor to Grist Ratio], 'Attenuation Default': [Current attenuation], 'Save On Close': [Whether or not to save on close], 'Default Boil Time': [Boil Time], 'Replace Defaults': [Overwrite Defaults]}
 ```
+
+# Configuration Files
+### File Layout/Format
+`grain_data.txt:`
+```
+[Grist Name]    [EBC]    [Type]    [Extract]    [Moisture]    [Fermentability]    [Single Line Description]
+```
+`hop_data.txt:`
+```
+[Hop Name]     [Type]    [Origin]    [Alpha]    [Use]    [Single Line Description]
+```
+`yeast_data.txt:`
+```
+[Yeast Name]    [Lab]    [Flocculation]    [Attenuation]    [Temperature]    [Origin]    [Single Line Description]
+```
+`water_chem_data.txt:`
+```
+[Addition Name]    [Time or N/A]    [Type]
+```
+`defaults.txt:`
+```
+efficiency=Efficiency Percentage
+volume=Default Volume
+evaporation=Scale from Volume to Boil Volume
+LGratio=Liquor To Grist Ratio
+attenuation=Default Attenuation
+save_close=Save on Close
+boil_time=Default Boil Time
+replace_defaults=Wipe Default Database on Launch
+```
+
+
+### Editing Configuration Files
+When editing Configuration Files you have two main options. Firstly, to open Wheelers Wort Works and edit the values based off there retrospective editor (`hop_data.txt:Hop Editor`, `grain_data.txt:Grist Editor`, `yeast_data.txt:Yeast Editor`, `defaults.txt:Defaults Editor`). The other option is to open the retrospective text files and use the above formatting to input data. `hop_data.txt` and `grain_data.txt` can be overwritten by Graham Wheeler's Beer Engine Configuration Files if you wish to use an old database.
+
+**Import Note when Editing Configuration Files:** By default, when you make changes to Database Files they merely append to/change the default values found inside `brew_data.py` and `brew_data2.py`. If you wish to overwrite the database (use only Configuration Files), you must uncheck the button `Update Default Configuration` or change `replace_defaults` under `defaults.txt` to True.
