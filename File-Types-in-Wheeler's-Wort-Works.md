@@ -47,4 +47,13 @@ miscel§ogfixed	[Is Original Gravity Fixed (1 or 0)]
 miscel§ebufixed	[Are the IBU/EBUs Fixed (1 or 0)]
 miscel§origgrav	[Brew Original Gravity]
 ```
+# The `.berfx` format
+### The Basics
+Wheeler's Wort Works incorporates an alternative saving system that is missing from Graham Wheeler's Beer Engine (this results in a loss in compatibility between the Original Beer Engine and Wheeler's Wort Works when using it). It's sole intent is to prevent the following occurrence/theoretical story:
+***
+It has been a grueling day of work, and a home brewer finally sits at his computer ready to set up for his next brew he is hoping to make at the week-end. He then discovers his current Belgian Pale Malt doesn't conform with his Baird Low Colour Pale Malt that was his normal Pale Malt. He decides to temporarily change his Pale Malt data to the values of his Belgian Pale Malt. After finishing he chooses to save the file as a `.berf` and walks away all his numbers exactly how he both expected and wanted.
 
+A month goes past and he comes back to his Brew; however, on opening it he discovers all his numbers have deviated from what he had originally. He rushes to the Grist Editor and suddenly realizes he has reset his Pale Malt back to the Baird Low Colour Pale Malt values. He now has a file which looks different whenever he checks it, it deviates on any update of his database. A single change of a database value could provide drastically different results.
+
+Here arrives the convenience of `.berfx`. He could simply have saved the file as a `.berfx` and it doesn't change when being opened, it works on anybodies' system even if they lack any database values.
+***
