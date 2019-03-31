@@ -155,3 +155,10 @@ replace_defaults=Wipe Default Database on Launch
 When editing Configuration Files you have two main options. Firstly, to open Wheelers Wort Works and edit the values based off there retrospective editor (`hop_data.txt:Hop Editor`, `grain_data.txt:Grist Editor`, `yeast_data.txt:Yeast Editor`, `defaults.txt:Defaults Editor`). The other option is to open the retrospective text files and use the above formatting to input data. `hop_data.txt` and `grain_data.txt` can be overwritten by Graham Wheeler's Beer Engine Configuration Files if you wish to use an old database.
 
 **Import Note when Editing Configuration Files:** By default, when you make changes to Database Files they merely append to/change the default values found inside `brew_data.py` and `brew_data2.py`. If you wish to overwrite the database (use only Configuration Files), you must uncheck the button `Update Default Configuration` or change `replace_defaults` under `defaults.txt` to True.
+
+# The `.html` files
+## The Simple HTML Option
+The idea of the HTML Option is a sharable document anybody can open, and also an easy to read record of your project. It may also be used as a quick reference point while brewing.
+
+## The Complex HTML Option 
+The Complex HTML File requires an internet connection; however, adds the ability to press on headers and sort by on each section
