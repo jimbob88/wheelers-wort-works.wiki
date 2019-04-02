@@ -12,3 +12,5 @@ This application can be used to plan, inspect and/or edit a brew. It will predic
 There are options to edit the grist, hop, and yeast databases, so extra components can be entered and their contents changed as and when needed.
 
 There will be a set of simple walk through instructions to demonstrate the use of each part of Wheelers Wort Works.
+
+But first [how to install Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/Installing-and-Setting-Up-Wheeler's-Wort-Works)
