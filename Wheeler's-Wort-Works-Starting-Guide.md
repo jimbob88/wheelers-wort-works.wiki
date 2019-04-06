@@ -69,3 +69,48 @@ In the Hop Variety Area click on Fuggle, then move over to the `Adjust Weight` s
 Your Engine Room should now look something like this:
 
 ![Engine Room](https://user-images.githubusercontent.com/9913366/55509948-166d9500-5655-11e9-8d64-77f8d9d14b7b.png)
+
+# Saving the recipe
+Now we have completed the creation of Banks' Hanson's Mild, you most likely would like to save your creation so you can come back to it at a later date. In the latest edition of Wheeler's Wort Works there are two types of save file, those being `·berf` and `.berfx`. More in-depth information can be discovered [here](https://github.com/jimbob88/wheelers-wort-works/wiki/File-Types-in-Wheeler's-Wort-Works), but this guide will only cover the basic concepts of both files (ripped from the aforementioned link).
+
+## The `.berf` format
+### The Basics
+The first of Wheeler's Wort Works core save files is the `.berf` format. It is inherited from Graham Wheeler's Original Beer Engine. They have been implemented into Wheeler's Wort Works to provide loose backwards compatibility with the Original Beer Engine.
+
+Wheeler's Wort Works' implementation of the `.berf` format allows the opening of old files and also allows a user to open Wheeler's Wort Works created `.berf` files in the Original Beer Engine (theoretically). **NOTE:** Properties such as Water Chemistry Additions and Yeasts are not compatible with the Original Beer Engine.
+
+## The `.berfx` format
+### The Basics
+Wheeler's Wort Works incorporates an alternative saving system that is missing from Graham Wheeler's Beer Engine (this results in a loss in compatibility between the Original Beer Engine and Wheeler's Wort Works when using it). It's sole intent is to prevent the following occurrence/theoretical story:
+***
+It has been a grueling day of work, and a home brewer finally sits at his computer ready to set up for his next brew he is hoping to make at the week-end. He then discovers his current Belgian Pale Malt doesn't conform with his Baird Low Colour Pale Malt that was his normal Pale Malt. He decides to temporarily change his Pale Malt data to the values of his Belgian Pale Malt. After finishing he chooses to save the file as a `.berf` and walks away all his numbers exactly how he both expected and wanted.
+
+A month goes past and he comes back to his Brew; however, on opening it he discovers all his numbers have deviated from what he had originally. He rushes to the Grist Editor and suddenly realizes he has reset his Pale Malt back to the Baird Low Colour Pale Malt values. He now has a file which looks different whenever he checks it, it deviates on any update of his database. A single change of a database value could provide drastically different results.
+
+Here arrives the convenience of `.berfx`. He could simply have saved the file as a `.berfx` and it doesn't change when being opened, it works on anybodies' system even if they lack any database values.
+***
+
+## Saving these formats
+Generally speaking the user goes to `File > Save` (Or press Ctrl+S) if they wish to save and overwrite their existing project, by default if the user hasn't saved their existing project yet the `Save As` menu will appear. Otherwise they should go to `File > Save As` (Or press Ctrl+Shift+S), which will open a dialogue in which they can choose the name and location of the save file as shown in the following GIF:
+![Save As Dialogue](https://user-images.githubusercontent.com/9913366/55667821-50a78400-5859-11e9-8ba1-d5f0d06b0e61.gif)
+
+The Save As Dialogue explained (LINUX):
+![Save As Dialogue Explained](https://user-images.githubusercontent.com/9913366/55667982-3078c480-585b-11e9-9abd-dd5eff2c3fe2.png)
+
+If you wish to save as a `.berfx` simply add `.berfx` to the end of your filename.
+
+# Printing to the browser (HTML)
+## The `.html` files
+### The Simple HTML Option
+To print a Simple HTML File simply go through the menus `File > Print > Simple HTML` or press `Ctrl+P`.
+The idea of the HTML Option is a sharable document anybody can open, and also an easy to read record of your project. It may also be used as a quick reference point while brewing.
+
+Banks' Hanson's Mild looks like this in Simple HTML Form:
+![Banks' Hanson's Mild Simple HTML](https://user-images.githubusercontent.com/9913366/55668086-7c783900-585c-11e9-9bcf-80c81ef7fc5c.png)
+
+### The Complex HTML Option 
+To print a Complex HTML File simply go through the menus `File > Print > Complex HTML` or press `Ctrl+Shift+P`.
+The Complex HTML File requires an internet connection; however, adds the ability to press on headers and sort by on each section.
+
+Banks' Hanson's Mild works like this in Complex HTML Form:
+![Banks' Hanson's Mild Complex HTML](https://user-images.githubusercontent.com/9913366/55668119-f5779080-585c-11e9-83ec-ef7eb5f6fccd.gif)
