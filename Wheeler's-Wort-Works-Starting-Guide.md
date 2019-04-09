@@ -2,7 +2,7 @@ This guide is not meant to be an all-inclusive guide for the usage of Wheeler's 
 
 # The Recipe
 ### Banks' Hanson's Mild
-
+Taken as an extract from Graham Wheeler's "Brew your own British Real Ale" Second Edition
 | Fermentable Ingredient | 23 litres |   | Hop                  | 23 litres |
 |------------------------|-----------|---|----------------------|-----------|
 | Pale Malt (grams)      | 3190      |   | Fuggle Hops (grams)  | 21        |
