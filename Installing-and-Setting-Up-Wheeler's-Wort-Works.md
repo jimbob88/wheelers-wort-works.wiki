@@ -44,3 +44,53 @@ the `wheelers-wort-works-master.zip` file with your Archive Manager of choice an
 If Python isn't installed follow [this simple guide](https://docs.python-guide.org/starting/install3/osx/ "OSX Guide") then continue to the next step.
 
 Open a terminal, and cd into your `wheelers-wort-works-master` folder, then open with `python3 main.py` or `python main.py`.
+
+# Using Wheeler's Wort Works Command Line Interface
+Wheeler's Wort Works now comes built-in with the ability to control certain areas through the command line - things such as mode, the ability to update and the ability to open a `.berf` or `.berfx`.
+
+A general idea of each command is provided with the help command:
+```bash
+$ wheelers-wort-works -h
+usage: main.py [-h] [-f FILE] [-u] [-U] [-l] [-d]
+
+Arguments
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -f FILE, --file FILE  The file to open `--file file_name.berf[x]` (default:
+                        None)
+  -u, --update          Using the current `update.py`, download the latest
+                        GitHub files (default: False)
+  -U, --coreupdate      Pull `update.py` from GitHub, then download the latest
+                        GitHub files (default: False)
+  -l, --local           Use the local mode (default: False)
+  -d, --deb             Use the debian mode (only use on a Debian/Ubuntu
+                        system) (default: False)
+
+```
+
+#### `-f FILE, --file FILE`
+The file option is used to open Wheeler's Wort Works with a `.berfx` or `.berf`. So the UNIX command `wheelers-wort-works --file No\ Name.berf` opens Wheeler's Wort Works with No Name.berf open.
+
+#### `-u, --update`
+This updates your current setup from the master branch on GitHub. It uses your current `update.py` and isn't thoroughly recommended to run unless you are attempting to save data. The following is much more recommended.
+
+#### `-U, --coreupdate`
+This is the recommended way to update your install of Wheeler's Wort Works as it pulls the latest update file from GitHub (this means updates should work better and have less chance of breaking) and is used in the following syntax.
+**Linux(Ubuntu/Debian)**
+```bash
+sudo wheelers-wort-works --coreupdate
+```
+**Source**
+```bash
+python main.py --coreupdate
+```
+**NOTE:** `--coreupdate` deprecates `--coreupdate save`
+
+#### `-l, --local`
+Use the local directory to place configuration files (e.g. `hop_data.txt`, `grist_data.txt` etc.) and use the local directory for a recipe area.
+
+#### `-d, --deb`
+Use `~/.config/Wheelers-Wort-Works` to place configuration files (e.g. `hop_data.txt`, `grist_data.txt` etc.) and use `~/.config/Wheelers-Wort-Works/recipes` for a recipe area.
+
+**NOTE:** Errors will occur if `logo.png` doesn't exist in the following location: `/usr/include/wheelers-wort-works/logo.png`
