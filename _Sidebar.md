@@ -1,15 +1,15 @@
 # Table of Contents
 [Home](https://github.com/jimbob88/wheelers-wort-works/wiki)
 ***
-[Installing and setting up Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/Installing-and-Setting-Up-Wheeler's-Wort-Works)
+[Installing and Setting Up Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/Installing-and-Setting-Up-Wheeler's-Wort-Works)
 
-[Wheeler's Wort Works starting guide](https://github.com/jimbob88/wheelers-wort-works/wiki/Wheeler's-Wort-Works-Starting-Guide)
+[Wheeler's Wort Works Starting Guide](https://github.com/jimbob88/wheelers-wort-works/wiki/Wheeler's-Wort-Works-Starting-Guide)
 
-[Wheeler's Wort Works examples](https://github.com/jimbob88/wheelers-wort-works/wiki/Wheeler's-Wort-Works-Examples)
+[Wheeler's Wort Works Examples](https://github.com/jimbob88/wheelers-wort-works/wiki/Wheeler's-Wort-Works-Examples)
 
 [Updating Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/Updating-Wheeler's-Wort-Works)
 ***
-[Frequently asked questions](https://github.com/jimbob88/wheelers-wort-works/wiki/Frequently-Asked-Questions)
+[Frequently Asked Questions](https://github.com/jimbob88/wheelers-wort-works/wiki/Frequently-Asked-Questions)
 ***
 [File types in Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/File-Types-in-Wheeler's-Wort-Works)
 ***
