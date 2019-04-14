@@ -34,4 +34,68 @@ Underneath the Brew Properties section is where users will find the Fermentable 
 
 ![Fermentable Ingredients](https://user-images.githubusercontent.com/9913366/56062655-0d6f7880-5d65-11e9-85f6-4708a2377c4d.png)
 (Will be Expanded in the Future)
+***
+### Fermentable Ingredients Table
+The first section of the Fermentable Ingredients area you discover is the table in which items are placed:
 
+![Fermentable Ingredients Table](https://user-images.githubusercontent.com/9913366/56091443-f638a400-5ea6-11e9-9b15-d511d377648a.png)
+
+This table is where you will be able to see your current Grists.
+
+#### The Columns
+##### `Fermentable Ingredient`
+This column contains the name of the ingredient i.e. Amber Malt
+
+##### `EBC`
+EBC stands for European Brewing Convention, the lower this number is the lighter the malt is. 
+
+- `6 - 9` EBC: Pale to light blonde
+- `9 - 12` EBC: Blonde - yellow
+- `12 - 20` EBC: Gold
+- `20 - 30` EBC: Amber
+- `30 - 45` EBC: Copper
+- `45 - 75` EBC: Dark copper / brown
+- `75 - 120` EBC: Very dark brown, transparent
+- `>120` EBC: Black, non transparent
+
+Source: https://www.beerwulf.com/en-nl/articles-about-craft-beer/beer-and-figures
+
+##### `Grav`
+Short for Gravity, this shows the amount of gravity the Grist has. So if you have a beer of original gravity `1031.9`, all the numbers in the Grav column should sum to `~31.9`
+
+##### `lb:oz`
+Simply put, this is the weight put in the format `pounds:ounces` (it is NOT a ratio).
+
+##### `Grams`
+The mass of the given Grist in grams.
+
+##### `%`
+The percentage of mass the given Grist has. For example, if you have two grists with `100g` and `200g` respectively the first would have `33.3%` and the second would have `66.6%`.
+***
+### Add New button
+The `Add New` button is rather self explanatory it is used to add new Grists to the Fermentable Grists Table.
+
+![Add New Screenshot](https://user-images.githubusercontent.com/9913366/56091857-161e9680-5eac-11e9-9ae2-4047aafbca26.png)
+
+#### The Dialogue
+![Add New Dialogue](https://user-images.githubusercontent.com/9913366/56091710-0e5df280-5eaa-11e9-8068-023c14637af2.png)
+
+This Dialogue is also rather self-explanatory - clicking on items in the table than pressing Add New will add the item into your Fermentable Ingredients Table. 
+
+This is show in this short clip:
+
+![Short Add New Clip](https://user-images.githubusercontent.com/9913366/56091838-deafea00-5eab-11e9-94aa-fd21d0fa36c9.gif)
+
+### Adjust Weight
+
+The Adjust Weight Section (Found just underneath the Add New button), is where you can adjust the MASS of the selected Grist.
+
+![Adjust Weight](https://user-images.githubusercontent.com/9913366/56091911-f176ee80-5eac-11e9-9a9b-64e05ec4b4d3.png)
+
+This short clip outlines its usage:
+![Adjust Weight Clip](https://user-images.githubusercontent.com/9913366/56091924-2aaf5e80-5ead-11e9-9e3d-9f023ec74124.gif)
+
+#### Using Imperial Units
+If you wish to use Imperial Units (i.e. lb/oz) you must check the Imperial Units Button:
+
+![Imperial Units](https://user-images.githubusercontent.com/9913366/56091954-b0330e80-5ead-11e9-9d25-86d009cfb74d.gif)
