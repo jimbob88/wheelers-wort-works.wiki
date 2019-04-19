@@ -99,3 +99,8 @@ This short clip outlines its usage:
 If you wish to use Imperial Units (i.e. lb/oz) you must check the Imperial Units Button:
 
 ![Imperial Units](https://user-images.githubusercontent.com/9913366/56091954-b0330e80-5ead-11e9-9d25-86d009cfb74d.gif)
+
+#### Remove
+If you wish to remove an inputted item, you use simple select the grain that you wish to remove, then press the button labelled `Remove`. This clip outlines its usage:
+
+![Remove Button](https://user-images.githubusercontent.com/9913366/56417060-a7b24d80-628a-11e9-8015-1803d26c2d3e.gif)
