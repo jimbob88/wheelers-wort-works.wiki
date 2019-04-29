@@ -43,7 +43,7 @@ the `wheelers-wort-works-master.zip` file with your Archive Manager of choice an
 
 If Python isn't installed follow [this simple guide](https://docs.python-guide.org/starting/install3/osx/ "OSX Guide") then continue to the next step.
 
-Open a terminal, and cd into your `wheelers-wort-works-master` folder, then open with `python3 main.py` or `python main.py`.
+Open a terminal, and cd into your `wheelers-wort-works-master` folder, then open with `python3 main.py` or `python main.py` - python3 is thoroughly recommended over python2 (PIP drops support for python2 January 1st 2020).
 
 # Using Wheeler's Wort Works Command Line Interface
 Wheeler's Wort Works now comes built-in with the ability to control certain areas through the command line - things such as mode, the ability to update and the ability to open a `.berf` or `.berfx`.
