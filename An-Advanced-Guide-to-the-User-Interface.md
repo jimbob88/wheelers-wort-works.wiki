@@ -104,3 +104,8 @@ If you wish to use Imperial Units (i.e. lb/oz) you must check the Imperial Units
 If you wish to remove an inputted item, you use simple select the grain that you wish to remove, then press the button labelled `Remove`. This clip outlines its usage:
 
 ![Remove Button](https://user-images.githubusercontent.com/9913366/56417060-a7b24d80-628a-11e9-8015-1803d26c2d3e.gif)
+
+#### Original Gravity
+> Original Gravity (OG), sometimes called original extract, is a measure of the solids content originally in the wort, before alcoholic fermentation has commenced to produce the beer. OG is one of the major measurements used by brewers to determine the future alcohol content of a beer fermented from a particular wort. [Source](https://beerandbrewing.com/dictionary/c9EBwhgZpA/)
+
+The number produced is in the 1000s yet many brewers use only 1s - it doesn't exactly matter but Wheeler's Wort Works requires you use numbers around the 1000s (not 1.x).
