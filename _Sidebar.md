@@ -18,5 +18,8 @@
 [An Advanced Guide to the Hop/Grist/Yeast Editors](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Hop%E2%81%84Grist%E2%81%84Yeast-Editor)
 
 [An Advanced Guide to the Defaults Editor](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Defaults-Editor)
+
+[An Advanced Guide to the Experimental Attenuation Tab](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Experimental-Attenuation-Tab)
+
 ***
 [Credits](https://github.com/jimbob88/wheelers-wort-works/wiki/Credits)
