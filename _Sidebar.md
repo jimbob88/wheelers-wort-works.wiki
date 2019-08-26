@@ -21,5 +21,6 @@
 
 [An Advanced Guide to the Experimental Attenuation Tab](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Experimental-Attenuation-Tab)
 
+[A Simple Guide for the Notes Area](https://github.com/jimbob88/wheelers-wort-works/wiki/A-Simple-Guide-for-the-Notes-Area)
 ***
 [Credits](https://github.com/jimbob88/wheelers-wort-works/wiki/Credits)
