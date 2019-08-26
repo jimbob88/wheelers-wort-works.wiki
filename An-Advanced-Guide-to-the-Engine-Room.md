@@ -1,5 +1,3 @@
-This is a work-in-progress guide to the Engine Room (hence it not being included in the table of contents)
-
 # The Engine Room
 
 This guide is intended to clear up obscurity surrounding the use of, and the different buttons (special thanks to Bobbicat once again for providing some simple starting ways to write this section of the wiki).
