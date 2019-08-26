@@ -13,4 +13,6 @@
 ***
 [File types in Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/File-Types-in-Wheeler's-Wort-Works)
 ***
+[An Advanced guide to the Engine Room](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room)
+***
 [Credits](https://github.com/jimbob88/wheelers-wort-works/wiki/Credits)
