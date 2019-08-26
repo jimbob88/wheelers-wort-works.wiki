@@ -171,7 +171,7 @@ The `Add Hop` button is rather self explanatory it is used to add new Hops to th
 #### The Dialogue
 ![Add Hop Dialogue](https://user-images.githubusercontent.com/9913366/63689367-aaf1b300-c801-11e9-99cf-09fcb0c2099a.png)
 
-This Dialogue is also rather self-explanatory, it is split into two columns, the first being the Hop Variety and the second being the [Type](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-User-Interface#type) Clicking on items in the table than pressing Add New will add the item into your Hop Variety Table. 
+This Dialogue is also rather self-explanatory, it is split into two columns, the first being the Hop Variety and the second being the [Type](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room#type) Clicking on items in the table than pressing Add New will add the item into your Hop Variety Table. 
 
 This is shown in this short clip:
 ![Short Add Hop Clip](https://user-images.githubusercontent.com/9913366/63689785-cf9a5a80-c802-11e9-84bd-a4a6bd716c9d.gif)
@@ -195,7 +195,7 @@ If you wish to use Imperial Units (i.e. lb/oz) you must check the Imperial Units
 > International Bitterness Units (IBU) is the standard measurement of perceived bitterness in beer, a quality imparted by the addition of hops during its brewing process. [Source](https://www.thespruceeats.com/international-bitterness-units-353089)
 
 ##### Fixed Bitterness IBUs 
-The basic concept is found [here](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-User-Interface/_edit#fixed-original-gravity)
+The basic concept is found [here](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room/_edit#fixed-original-gravity)
 
 #### Zero
 If you wish to reset an inputted hop, you select the hop that you wish to reset, then press the button labelled `Zero`. This clip outlines its usage:
@@ -204,8 +204,8 @@ If you wish to reset an inputted hop, you select the hop that you wish to reset,
 
 #### Alpha Increase/Decrease
 ![Alpha Increase/Decrease Buttons](https://user-images.githubusercontent.com/9913366/63697996-dda5a680-c815-11e9-95b5-1b2766f1730d.png)
-The use of these buttons allows a user to change the amount of [Alpha Acid](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-User-Interface#alpha) within the Hop.
+The use of these buttons allows a user to change the amount of [Alpha Acid](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room#alpha) within the Hop.
 
 #### Time Increase/Decrease
 ![2019-08-26_15-38](https://user-images.githubusercontent.com/9913366/63698836-9a4c3780-c817-11e9-99f5-cf0a2676689e.png)
-The use of these buttons allows a user to change the amount in the [Time Column](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-User-Interface#time) of the selected Hop.
+The use of these buttons allows a user to change the amount in the [Time Column](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room#time) of the selected Hop.
