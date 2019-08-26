@@ -33,7 +33,7 @@ The simplest way to explain this button is that it temporarily stores your chang
 ###### The Advanced Explanation
 Wheeler's Wort Works, uses 3 core dictionaries for the main 3 editors (The Hop/Grist/Yeast Editor). When you press on an item in the Scrolled listbox, the dictionary is queried with the name of the selected Ingredient (i.e. Challenger), all the data for this Ingredient (its definition) is then loaded. When you make changes to the values in the Entries and then press the `Done` Button, your changed values are loaded into temporary memory (RAM). On closing the application this data is cleared and on next launch the database found on your system is loaded instead.
 
-This means if you make 8 renditions (within the same editor) and then press [Save to Database](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Hop-Grist-Yeast-Editor/_edit#the-save-to-database-button) all 8 changes are saved to your Drive.
+This means if you make 8 renditions (within the same editor) and then press [Save to Database](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Hop-Grist-Yeast-Editor#the-save-to-database-button) all 8 changes are saved to your Drive.
 
 #### The `Save to Database` Button
 The `Save to Database` Button is used to save the in memory copies of the current editors database to your drive so that on launch these values will be pulled
