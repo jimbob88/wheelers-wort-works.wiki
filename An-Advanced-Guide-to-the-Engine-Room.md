@@ -203,6 +203,11 @@ If you wish to reset an inputted hop, you select the hop that you wish to reset,
 
 ![Hop Reset Example](https://user-images.githubusercontent.com/9913366/63697300-8eab4180-c814-11e9-8a41-cd039de30d08.gif)
 
+#### Remove
+If you wish to remove an inputted hoop, you select the hop that you wish to remove, then press the button labelled `Remove`. This clip outlines its usage:
+
+![Remove Button](https://user-images.githubusercontent.com/9913366/63961979-e1416380-ca89-11e9-8b33-db77fdbe2bfb.gif)
+
 #### Alpha Increase/Decrease
 ![Alpha Increase/Decrease Buttons](https://user-images.githubusercontent.com/9913366/63697996-dda5a680-c815-11e9-95b5-1b2766f1730d.png)
 The use of these buttons allows a user to change the amount of [Alpha Acid](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room#alpha) within the Hop.
