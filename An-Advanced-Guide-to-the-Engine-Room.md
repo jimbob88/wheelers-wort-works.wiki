@@ -215,3 +215,6 @@ The use of these buttons allows a user to change the amount of [Alpha Acid](http
 #### Time Increase/Decrease
 ![2019-08-26_15-38](https://user-images.githubusercontent.com/9913366/63698836-9a4c3780-c817-11e9-99f5-cf0a2676689e.png)
 The use of these buttons allows a user to change the amount in the [Time Column](https://github.com/jimbob88/wheelers-wort-works/wiki/An-Advanced-Guide-to-the-Engine-Room#time) of the selected Hop.
+
+## The Quit Button
+The Quit button does exactly what is says on the tin - it allows the user to quit Wheeler's Wort Works, it is no different from closing the program in any other way. 
