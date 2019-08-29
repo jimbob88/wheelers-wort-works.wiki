@@ -26,6 +26,9 @@ Individual Hop IBUs -> `refresh_indiv_ibu()`
 
 If you do not understand the use of Boil Volume, it would be recommended to set it to the same as Volume. (The concept of Boil Volume will be further expanded in the future)
 
+### The `Recalculate` Button
+The Recalculate button is used to force an update of the calculations performed by Wheeler's Wort Works, often this recalculation is done automatically; however, the button is there as a just in case type system to help when using fixed settings.
+
 ## Fermentable Ingredients (Grains/Grists)
 
 Underneath the Brew Properties section is where users will find the Fermentable Ingredients Section:
