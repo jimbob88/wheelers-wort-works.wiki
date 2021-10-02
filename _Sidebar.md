@@ -23,4 +23,6 @@
 
 [A Simple Guide for the Notes Area](https://github.com/jimbob88/wheelers-wort-works/wiki/A-Simple-Guide-for-the-Notes-Area)
 ***
+[How I programmed multi language support in Wheeler's Wort Works](https://github.com/jimbob88/wheelers-wort-works/wiki/How-I-programmed-multi-language-support-in-Wheeler's-Wort-Works)
+***
 [Credits](https://github.com/jimbob88/wheelers-wort-works/wiki/Credits)
